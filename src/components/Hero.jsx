@@ -1,5 +1,5 @@
 import React from "react";
-import { profile, profile2 } from "../assets";
+import { profile2 } from "../assets";
 
 const Hero = () => {
   return (
@@ -9,17 +9,18 @@ const Hero = () => {
           <h1 className="text-5xl font-bold text-white">
             <span className="tracking-tight">hi, i'm palash</span> 👋
           </h1>
-          <p className="mt-4 text-md text-white tracking-wider">
-            I am an undergraduate Computer Science Student at{" "}
+          <p className="mt-8 text-md text-white tracking-wider">
+            I am an 18 year old Web Development Enthusiast, pursuing Computer
+            Science at{" "}
             <span className="font-extrabold text-yellow-300">NMIMS MPSTME</span>{" "}
             in Mumbai. I am in my{" "}
             <span className="font-extrabold text-yellow-300">3rd year</span> of
-            the B.Tech Integrated Program and I am currently looking for{" "}
-            <span className="font-extrabold text-yellow-300">Internships</span>{" "}
-            in the field of Software Development and Web Development.
+            the B.Tech Integrated Program.
+            <br />I am a passionate learner and love to explore new cool
+            technologies.
           </p>
         </div>
-        <div className="mt-8 md:mt-0">
+        <div className="mt-8 md:mt-0 select-none">
           <img
             className="w-32 h-32 object-cover object-right-top rounded-full mx-auto md:mx-0"
             src={profile2}

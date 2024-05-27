@@ -1,14 +1,15 @@
 import React from "react";
 import { BrowserRouter } from "react-router-dom";
-import { Hero, Navbar, Stars } from "./components";
+import { Hero, Navbar, Stars, TechStack } from "./components";
 
 const App = () => {
   return (
     <BrowserRouter>
       <div className="relative z-0 bg-primary h-screen w-screen">
-        <Stars className="fixed inset-0 z-[-1] bg-primary" />
         <Navbar />
+        <Stars className="fixed inset-0 z-[-1] bg-primary" />
         <Hero />
+        <TechStack />
       </div>
     </BrowserRouter>
   );
