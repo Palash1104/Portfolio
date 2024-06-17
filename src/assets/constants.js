@@ -16,6 +16,11 @@ import c from "./tech/c.png";
 import materialui from "./tech/materialui.png";
 import bootstrap from "./tech/bootstrap.png";
 
+import github from "../assets/tech/github.svg";
+import linkedin from "../assets/tech/linkedin.svg";
+import instagram from "../assets/tech/instagram.svg";
+import gmail from "../assets/tech/gmail.svg";
+
 export const technologies = [
   {
     name: "HTML",
@@ -64,5 +69,28 @@ export const technologies = [
   {
     name: "C",
     icon: c,
+  },
+];
+
+export const socialLinks = [
+  {
+    href: "https://github.com/Palash1104",
+    imgSrc: github,
+    alt: "GitHub",
+  },
+  {
+    href: "https://www.linkedin.com/in/palash-tralshawala-b83a222b2/",
+    imgSrc: linkedin,
+    alt: "LinkedIn",
+  },
+  {
+    href: "https://www.instagram.com/palash_tralshawala/",
+    imgSrc: instagram,
+    alt: "Instagram",
+  },
+  {
+    href: "mailto:tralpalash@gmail.com",
+    imgSrc: gmail,
+    alt: "Gmail",
   },
 ];
