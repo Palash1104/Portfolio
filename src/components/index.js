@@ -1,0 +1,15 @@
+export { default as Banner } from "./Banner";
+export { default as Navbar } from "./Navbar";
+export { default as Hero } from "./Hero";
+export { default as BlackHole } from "./BlackHole";
+export { default as Work } from "./Work";
+export { default as Stack } from "./Stack";
+export { default as Experience } from "./Experience";
+export { default as Recognition } from "./Recognition";
+export { default as Certifications } from "./Certifications";
+export { default as About } from "./About";
+export { default as Contact } from "./Contact";
+export { default as Footer } from "./Footer";
+export { default as Section } from "./Section";
+export { default as Stars } from "./Stars";
+export { default as SideNav } from "./SideNav";
