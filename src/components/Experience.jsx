@@ -20,14 +20,17 @@ const Experience = () => (
           Where I&apos;ve built and led
         </h2>
         <p className="mt-[18px] text-[17px] leading-[1.55] text-muted">
-          Two roles in student tech clubs, alongside a B.Tech in Computer
-          Engineering.
+          Two roles in student tech clubs, and now quantum computing, alongside
+          a B.Tech in Computer Engineering.
         </p>
       </div>
 
       <div className="min-w-0 flex-[1.4_1_420px] pl-[30px]">
         <ol className="m-0 flex list-none flex-col gap-3.5 p-0">
           {timeline.map((item, i) => {
+            // Only the present gets the pink dot. Past roles are solid and
+            // neutral, schools are hollow.
+            const isCurrent = item.kind === "current";
             const isRole = item.kind === "role";
             const last = i === timeline.length - 1;
             return (
@@ -45,8 +48,8 @@ const Experience = () => (
                         i === 0
                           ? "linear-gradient(180deg, #ff8ca9, rgba(255,255,255,0.3))"
                           : i === 1
-                          ? "linear-gradient(180deg, rgba(255,255,255,0.3), rgba(255,255,255,0.18))"
-                          : "rgba(255,255,255,0.18)",
+                            ? "linear-gradient(180deg, rgba(255,255,255,0.3), rgba(255,255,255,0.18))"
+                            : "rgba(255,255,255,0.18)",
                     }}
                   />
                 )}
@@ -54,21 +57,26 @@ const Experience = () => (
                   aria-hidden="true"
                   className="absolute left-[-28px] top-[25px] box-border h-3.5 w-3.5 rounded-full"
                   style={
-                    isRole
+                    isCurrent
                       ? {
                           background: "#ff8ca9",
                           boxShadow: "0 0 0 4px #0b0b0d, 0 0 16px #ff8ca9",
                         }
-                      : {
-                          background: "#0b0b0d",
-                          border: "2px solid rgba(255,255,255,0.55)",
-                          boxShadow: "0 0 0 4px #0b0b0d",
-                        }
+                      : isRole
+                        ? {
+                            background: "rgba(255,255,255,0.7)",
+                            boxShadow: "0 0 0 4px #0b0b0d",
+                          }
+                        : {
+                            background: "#0b0b0d",
+                            border: "2px solid rgba(255,255,255,0.55)",
+                            boxShadow: "0 0 0 4px #0b0b0d",
+                          }
                   }
                 />
                 <span
                   className={`flex h-7 flex-none items-center rounded-full px-2.5 text-[12.5px] font-extrabold ${
-                    isRole
+                    isCurrent
                       ? "bg-accent text-panel"
                       : "bg-white/10 text-white"
                   }`}

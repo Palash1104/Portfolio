@@ -133,6 +133,33 @@
   }
 }
 
+/* Certificate rows are links: the title and the action pill turn pink. */
+.mn-cert-title,
+.mn-cert-action {
+  transition: color 0.2s ease, border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.mn-cert:hover .mn-cert-title,
+.mn-cert:hover .mn-cert-action {
+  color: theme("colors.accent");
+}
+
+.mn-cert:hover .mn-cert-action {
+  border-color: rgba(255, 140, 169, 0.45);
+  background-color: rgba(255, 140, 169, 0.1);
+}
+
+/* A row that scrolls sideways on phones without showing a scrollbar. */
+.mn-scrollrow {
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.mn-scrollrow::-webkit-scrollbar {
+  display: none;
+}
+
 /* Side navigation: each item slides in from the right the first time its
    section is reached, and the label turns pink on hover. */
 .mn-sidenav-item {

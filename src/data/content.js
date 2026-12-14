@@ -159,6 +159,13 @@ export const technologies = [
 // The timeline. kind "role" gets a filled dot, "school" a hollow one.
 export const timeline = [
   {
+    period: "Now",
+    title: "Quantum computing",
+    org: "Self-directed study",
+    desc: "Studying quantum computing and its applications.",
+    kind: "current",
+  },
+  {
     period: "2025–26",
     title: "Head of Tech, Findrome",
     org: "The Finance Cell of MPSTME · Term completed",
@@ -210,7 +217,7 @@ export const otherAwards = [
   {
     headline: "2nd",
     title: "Debathon",
-    desc: "Second place at the Tarq MPSTME's debathon with Conversify.",
+    desc: "Second place at Tarq MPSTME's debathon with Conversify.",
   },
   {
     headline: "Star",
@@ -219,17 +226,33 @@ export const otherAwards = [
   },
 ];
 
+// Each one links to where it can be verified. The MNIT certificate is a PDF
+// kept in public/certificates and opens in the browser's own PDF viewer.
 export const certifications = [
   {
     title: "Retrieval-Augmented Generation (RAG)",
     issuer: "Board Infinity on Coursera",
+    href: "https://www.coursera.org/account/accomplishments/verify/TMV122ESSWKK",
+    action: "Verify on Coursera",
   },
   {
     title: "QT-00 & QT-01: Foundations of Quantum Computing & Applications",
     issuer: "MNIT Jaipur",
+    href: "/certificates/MNIT_QT_0_1.pdf",
+    action: "View certificate",
   },
-  { title: "Basics of Quantum Information", issuer: "IBM badge" },
-  { title: "Quantum Machine Learning", issuer: "IBM badge" },
+  {
+    title: "Basics of Quantum Information",
+    issuer: "IBM badge",
+    href: "https://www.credly.com/badges/0c7f79e5-6b44-4a38-a335-c101d9cb816f",
+    action: "View on Credly",
+  },
+  {
+    title: "Quantum Machine Learning",
+    issuer: "IBM badge",
+    href: "https://www.credly.com/badges/6b4ae959-b862-43e3-8cae-d1dfaf2affb1",
+    action: "View on Credly",
+  },
 ];
 
 export const about = {

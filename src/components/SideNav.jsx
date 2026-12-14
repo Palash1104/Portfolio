@@ -74,7 +74,7 @@ const SideNav = () => {
   return (
     <nav
       aria-label="Sections you have visited"
-      className="pointer-events-none fixed right-0 top-1/2 z-20 -translate-y-1/2 pr-1 xl:pr-4"
+      className="pointer-events-none fixed right-0 top-1/2 z-20 -translate-y-1/2 pr-0 xl:pr-4"
     >
       <ul className="m-0 flex list-none flex-col items-end gap-1 p-0">
         {sections.slice(0, reached + 1).map((s, i) => {
@@ -89,7 +89,7 @@ const SideNav = () => {
                 href={`#${s.id}`}
                 aria-label={s.label}
                 aria-current={active ? "location" : undefined}
-                className={`mn-sidenav-link group flex h-7 items-center justify-end gap-2.5 rounded-full pl-2 pr-1.5 text-[13px] font-semibold xl:h-[34px] xl:border xl:px-3.5 ${
+                className={`mn-sidenav-link group flex h-7 w-5 items-center justify-center gap-2.5 rounded-full text-[13px] font-semibold xl:h-[34px] xl:w-auto xl:justify-end xl:border xl:px-3.5 ${
                   active
                     ? "text-white xl:border-accent/50 xl:bg-black/70"
                     : "text-muted xl:border-white/10 xl:bg-black/55"
