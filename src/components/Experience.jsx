@@ -75,7 +75,7 @@ const Experience = () => (
                   }
                 />
                 <span
-                  className={`flex h-7 flex-none items-center rounded-full px-2.5 text-[12.5px] font-extrabold ${
+                  className={`flex h-7 w-[84px] flex-none items-center justify-center rounded-full text-[12.5px] font-extrabold ${
                     isCurrent
                       ? "bg-accent text-panel"
                       : "bg-white/10 text-white"

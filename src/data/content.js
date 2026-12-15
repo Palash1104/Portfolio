@@ -168,7 +168,7 @@ export const timeline = [
   {
     period: "2025–26",
     title: "Head of Tech, Findrome",
-    org: "The Finance Cell of MPSTME · Term completed",
+    org: "The Finance Cell of MPSTME",
     desc: "Led the committee's technology function and built its new website. Mentored junior members in web development and version control with Git and GitHub.",
     kind: "role",
   },
